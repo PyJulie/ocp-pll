@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Data / checkpoints / outputs (reproducible artifacts, not in git)
+datasets/
+checkpoints/
+outputs/
+logs/
+results/
+*.pth
+*.npy
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Paper / latex (release separately)
+paper/
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
